@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atlas Web Studio — Sites que posicionam sua empresa</title>
+<meta name="description" content="A Atlas Web Studio cria sites modernos, estratégicos e profissionais para empresas que querem crescer no digital. Landing pages, cardápios digitais e sites para vendas.">
+<meta property="og:title" content="Atlas Web Studio — Sites que posicionam sua empresa">
+<meta property="og:locale" content="pt_BR">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0A0A0A;--card:#141414;--text:#F7F3EA;--muted:#A8A296;--line:#2B2820;--cyan:#E6C65C;--violet:#B8860B;--on:#0A0A0A;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#FFFFFF;--card:#FAF7EE;--text:#0A0A0A;--muted:#5A5548;--line:#E8E0CC;--cyan:#8A6508;--violet:#C9A227;--on:#FFFFFF}}
+:root[data-theme="light"]{--bg:#FFFFFF;--card:#FAF7EE;--text:#0A0A0A;--muted:#5A5548;--line:#E8E0CC;--cyan:#8A6508;--violet:#C9A227;--on:#FFFFFF}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.1;margin:0 0 .5em}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+section{padding:88px 0;position:relative}
+h2{font-size:clamp(1.7rem,3.8vw,2.6rem);max-width:22ch}
+.tag{color:var(--cyan);font-weight:600;font-size:.85rem;margin-bottom:12px;display:block}
+.sub{color:var(--muted);max-width:58ch}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font-family:Sora,sans-serif;font-weight:800;font-size:1.15rem;display:flex;align-items:center;gap:10px}
+.logo i{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--cyan),var(--violet));box-shadow:0 0 18px color-mix(in srgb,var(--cyan) 50%,transparent)}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:.92rem;color:var(--muted);align-items:center}
+nav a:hover{color:var(--cyan)}
+.menu{display:none;background:none;border:0;color:var(--text);font-size:1.7rem;cursor:pointer}
+@media(max-width:900px){.menu{display:block}nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:flex-start;background:var(--bg);padding:18px 24px;border-bottom:1px solid var(--line)}nav ul.open{display:flex}section{padding:64px 0}}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:999px;font-weight:600;border:1.5px solid transparent;transition:transform .2s,box-shadow .2s;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+.b1{background:linear-gradient(90deg,var(--cyan),var(--violet));color:var(--on);box-shadow:0 8px 28px color-mix(in srgb,var(--violet) 40%,transparent)}
+.b2{border-color:var(--line);color:var(--text)}
+.b2:hover{border-color:var(--cyan)}
+.hero{min-height:calc(100svh - 72px);display:flex;align-items:center;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(90px);opacity:.4;z-index:0;animation:drift 12s ease-in-out infinite alternate}
+.hero::before{width:380px;height:380px;background:var(--violet);top:-80px;right:-60px}
+.hero::after{width:320px;height:320px;background:var(--cyan);bottom:-100px;left:-60px;animation-delay:-5s}
+@keyframes drift{to{transform:translate(30px,24px)}}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{font-size:clamp(2.4rem,7vw,4.8rem);max-width:15ch;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--cyan),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:1.15rem;color:var(--muted);max-width:54ch}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin:28px 0}
+.hero .wrap>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}.hero .wrap>*:nth-child(2){animation-delay:.1s}.hero .wrap>*:nth-child(3){animation-delay:.2s}.hero .wrap>*:nth-child(4){animation-delay:.3s}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}}
+.stats{display:flex;gap:28px;flex-wrap:wrap}
+.stats div{font-size:.9rem;color:var(--muted)}.stats strong{display:block;color:var(--text);font-family:Sora,sans-serif}
+.strip{border-block:1px solid var(--line);overflow:hidden;padding:16px 0;white-space:nowrap}
+.strip div{display:inline-block;animation:slide 24s linear infinite;color:var(--muted);font-family:Sora,sans-serif;font-weight:600}
+.strip span{margin:0 26px}.strip span::before{content:"✦ ";color:var(--cyan)}
+@keyframes slide{to{transform:translateX(-50%)}}
+.grid{display:grid;gap:18px;margin-top:36px}.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:960px){.g4{grid-template-columns:1fr 1fr}}@media(max-width:760px){.g3{grid-template-columns:1fr}}@media(max-width:520px){.g4{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-5px);border-color:var(--cyan)}
+.card small{color:var(--cyan);font-weight:600;font-size:.78rem}
+.card h3{font-size:1.2rem;margin:.5em 0 .3em}.card p{margin:0;color:var(--muted);font-size:.96rem}
+.ic{font-size:1.6rem;color:var(--violet)}
+.about .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+@media(max-width:860px){.about .wrap{grid-template-columns:1fr}}
+.badge{aspect-ratio:1.2;border-radius:28px;display:grid;place-items:center;text-align:center;font-family:Sora,sans-serif;font-size:2rem;font-weight:800;background:linear-gradient(135deg,color-mix(in srgb,var(--cyan) 22%,var(--card)),color-mix(in srgb,var(--violet) 30%,var(--card)));border:1px solid var(--line)}
+.badge small{display:block;font-size:.8rem;letter-spacing:.3em;color:var(--cyan)}
+.price{font-family:Sora,sans-serif;font-size:2.4rem;font-weight:800;margin:.2em 0}
+.plan p{margin-bottom:20px}.plan .btn{width:100%;justify-content:center}
+.proj{aspect-ratio:4/3;border-radius:22px;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid var(--line);background:linear-gradient(160deg,color-mix(in srgb,var(--c) 40%,var(--card)),var(--card));transition:transform .3s}
+.proj:hover{transform:scale(1.03)}.proj small{color:var(--muted)}.proj h3{margin:0;font-size:1.25rem}
+.q{font-size:1rem;margin:0 0 18px}.who{display:flex;align-items:center;gap:12px;font-size:.9rem}
+.who b{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--cyan),var(--violet));color:var(--on);font-family:Sora,sans-serif}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";color:var(--cyan);font-size:1.3rem;line-height:1}details[open] summary::after{content:"–"}
+details p{color:var(--muted);margin:12px 0 0}
+.final{text-align:center;border-radius:32px;padding:64px 26px;background:linear-gradient(135deg,color-mix(in srgb,var(--cyan) 22%,var(--card)),color-mix(in srgb,var(--violet) 32%,var(--card)));border:1px solid var(--line)}
+.final h2{margin-inline:auto}.final .sub{margin:0 auto 26px}
+footer{border-top:1px solid var(--line);padding:48px 0 28px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+@media(max-width:800px){footer .wrap{grid-template-columns:1fr 1fr}}
+footer h4{margin:0 0 10px;font-family:Sora,sans-serif;font-size:.95rem}footer ul{list-style:none;margin:0;padding:0;line-height:2;color:var(--muted);font-size:.93rem}footer a:hover{color:var(--cyan)}
+.copy{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.85rem;text-align:center}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.proj.feat{grid-column:span 2;aspect-ratio:auto;min-height:260px;color:var(--text);border-color:var(--cyan);background:linear-gradient(160deg,color-mix(in srgb,var(--cyan) 38%,var(--card)),var(--card))}
+.proj.feat small{color:var(--cyan);font-weight:600}.proj.feat h3{font-size:1.4rem}
+@media(max-width:520px){.proj.feat{grid-column:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a href="#inicio" class="logo"><i></i>Atlas Web Studio</a>
+<nav aria-label="Menu principal"><button class="menu" id="mb" aria-label="Abrir menu">☰</button>
+<ul id="m"><li><a href="#servicos">Serviços</a></li><li><a href="#planos">Planos</a></li><li><a href="#projetos">Portfólio</a></li><li><a href="#beneficios">Benefícios</a></li><li><a href="#depoimentos">Depoimentos</a></li><li><a href="#faq">FAQ</a></li>
+<li><a class="btn b1" style="padding:9px 18px" href="https://wa.me/5585981591168" target="_blank" rel="noopener">Falar com a Atlas ↗</a></li></ul></nav>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="wrap">
+<span class="tag">Atlas Web Studio</span>
+<h1>Sites que fazem sua empresa <em>ser vista.</em></h1>
+<p>Criamos experiências digitais modernas, estratégicas e profissionais para transformar a presença online da sua empresa em uma ferramenta de crescimento.</p>
+<div class="cta"><a class="btn b1" href="https://wa.me/5585981591168" target="_blank" rel="noopener">Solicitar orçamento ↗</a><a class="btn b2" href="#servicos">Conhecer serviços</a></div>
+<div class="stats"><div><strong>Design estratégico</strong>para marcas reais</div><div><strong>100% responsivo</strong>em qualquer tela</div><div><strong>Atendimento direto</strong>do início ao lançamento</div></div>
+</div></section>
+<div class="strip" aria-hidden="true"><div><span>Design</span><span>Estratégia</span><span>Experiência</span><span>Performance</span><span>Presença digital</span><span>Design</span><span>Estratégia</span><span>Experiência</span><span>Performance</span><span>Presença digital</span></div></div>
+
+<section id="servicos"><div class="wrap">
+<span class="tag">O que fazemos</span><h2>Seu negócio merece mais do que apenas estar na internet.</h2>
+<p class="sub">Cada projeto é pensado para comunicar valor, gerar confiança e facilitar o caminho entre o visitante e o seu negócio.</p>
+<div class="grid g4">
+<div class="card"><small>01 — WEBSITE</small><div class="ic">◫</div><h3>Criação de Sites</h3><p>Sites profissionais, modernos e responsivos que representam sua marca e geram resultados.</p></div>
+<div class="card"><small>02 — CONVERSÃO</small><div class="ic">↗</div><h3>Landing Pages</h3><p>Páginas estratégicas focadas em conversão para campanhas, lançamentos e captação de leads.</p></div>
+<div class="card"><small>03 — CARDÁPIO</small><div class="ic">☰</div><h3>Cardápios Digitais</h3><p>Cardápios digitais interativos, modernos e personalizados para restaurantes e estabelecimentos.</p></div>
+<div class="card"><small>04 — SOB MEDIDA</small><div class="ic">✦</div><h3>Soluções Personalizadas</h3><p>Desenvolvemos soluções sob medida para atender às necessidades específicas do seu negócio.</p></div>
+</div></div></section>
+
+<section class="about"><div class="wrap">
+<div><span class="tag">Sobre a Atlas</span><h2>Mais que design. Estratégia, tecnologia e resultados.</h2>
+<p class="sub">A Atlas Web Studio nasceu para transformar ideias em experiências digitais de alto impacto.</p>
+<p class="sub">Unimos design, performance e estratégia para criar projetos que não apenas impressionam, mas que geram resultados reais.</p>
+<a class="btn b2" href="#projetos" style="margin-top:14px">Saiba mais sobre nós ↗</a></div>
+<div class="badge"><div><small>WEB STUDIO</small>ATLAS</div></div>
+</div></section>
+
+<section id="beneficios"><div class="wrap">
+<span class="tag">Por que escolher a Atlas?</span><h2>Benefícios que fazem a diferença.</h2>
+<div class="grid g4">
+<div class="card"><div class="ic">⏱</div><h3>Entrega Rápida</h3><p>Prazos ágeis sem comprometer a qualidade.</p></div>
+<div class="card"><div class="ic">▤</div><h3>100% Responsivo</h3><p>Perfeito em qualquer dispositivo.</p></div>
+<div class="card"><div class="ic">◎</div><h3>SEO Otimizado</h3><p>Estratégias que colocam seu site no topo do Google.</p></div>
+<div class="card"><div class="ic">♦</div><h3>Suporte Dedicado</h3><p>Acompanhamento próximo antes, durante e após o projeto.</p></div>
+</div></div></section>
+
+<section id="planos"><div class="wrap">
+<span class="tag">Planos</span><h2>Preços claros para cada tipo de projeto.</h2>
+<p class="sub">Sem letras miúdas. Você sabe exatamente o que está contratando.</p>
+<div class="grid g3">
+<div class="card plan"><h3>Landing Page</h3><div class="price">R$ 300</div><p>Página estratégica focada em conversão, ideal para campanhas e captação de leads.</p><a class="btn b1" href="https://wa.me/5585981591168" target="_blank" rel="noopener">Solicitar orçamento ↗</a></div>
+<div class="card plan"><h3>Cardápio Digital</h3><div class="price">R$ 300</div><p>Cardápio digital interativo e personalizado, pronto em 1 a 2 semanas.</p><a class="btn b1" href="https://wa.me/5585981591168" target="_blank" rel="noopener">Solicitar orçamento ↗</a></div>
+<div class="card plan"><h3>Site para Vendas</h3><div class="price">R$ 400</div><p>Site profissional voltado para vender produtos ou serviços com mais autoridade.</p><a class="btn b1" href="https://wa.me/5585981591168" target="_blank" rel="noopener">Solicitar orçamento ↗</a></div>
+</div></div></section>
+
+<section><div class="wrap">
+<span class="tag">Como funciona</span><h2>Do primeiro contato ao lançamento.</h2>
+<div class="grid g4">
+<div class="card"><small>01 / BRIEFING</small><h3>Entendemos</h3><p>Conhecemos sua empresa, objetivos e o que o projeto precisa comunicar.</p></div>
+<div class="card"><small>02 / DIREÇÃO</small><h3>Estruturamos</h3><p>Definimos a organização, a linguagem visual e a experiência da página.</p></div>
+<div class="card"><small>03 / CRIAÇÃO</small><h3>Construímos</h3><p>Transformamos a estratégia em uma interface moderna e responsiva.</p></div>
+<div class="card"><small>04 / LANÇAMENTO</small><h3>Publicamos</h3><p>Seu projeto fica pronto para representar sua empresa no digital.</p></div>
+</div></div></section>
+
+<section id="projetos"><div class="wrap">
+<span class="tag">Alguns projetos</span><h2>Projetos que viram resultados.</h2>
+<div class="grid g4">
+<!-- Para linkar ao site da FACE depois de publicado: troque este <div> por <a href="URL-DO-SITE"> -->
+<div class="proj feat" ><small>Feira cultural · Maranguape – CE</small><h3>FACE – Feira de Artesanato, Cultura e Empreendedorismo</h3></div>
+<div class="proj" style="--c:#D4AF37"><small>Fitness</small><h3>Bali Fitness</h3></div>
+<div class="proj" style="--c:#F7F3EA"><small>Moda</small><h3>Achilléa</h3></div>
+<div class="proj" style="--c:#B8860B"><small>Infantil</small><h3>Pitokinho</h3></div>
+<div class="proj" style="--c:#8A6D1E"><small>Cafeteria</small><h3>O melhor café, na sua melhor versão.</h3></div>
+</div></div></section>
+
+<section id="depoimentos"><div class="wrap">
+<span class="tag">Quem confia na Atlas</span><h2>O que dizem sobre o nosso trabalho.</h2>
+<div class="grid g3">
+<div class="card"><p class="q">“A Atlas entregou um site muito acima do que eu esperava, com um visual que realmente representa minha marca.”</p><div class="who"><b>BF</b><span><strong>Bali Fitness</strong><br>Cliente</span></div></div>
+<div class="card"><p class="q">“Processo rápido e profissional. O cardápio digital ficou lindo e facilitou muito o atendimento.”</p><div class="who"><b>PT</b><span><strong>Pitokinho</strong><br>Cliente</span></div></div>
+<div class="card"><p class="q">“Equipe atenciosa do início ao fim. O resultado final transmite exatamente a identidade que buscávamos.”</p><div class="who"><b>AC</b><span><strong>Achilléa</strong><br>Cliente</span></div></div>
+</div></div></section>
+
+<section id="faq"><div class="wrap" style="max-width:820px">
+<span class="tag">Perguntas frequentes</span><h2>Tudo o que você precisa saber.</h2>
+<details><summary>Qual o prazo de entrega de um projeto?</summary><p>Uma landing page fica pronta em cerca de 2 dias. Cardápios digitais levam de 1 a 2 semanas. Sites institucionais e soluções personalizadas têm prazo combinado conforme o escopo.</p></details>
+<details><summary>Vocês oferecem suporte após a entrega?</summary><p>Sim, todo projeto conta com acompanhamento próximo antes, durante e após o lançamento.</p></details>
+<details><summary>Como funciona o orçamento?</summary><p>Entendemos sua necessidade em uma conversa pelo WhatsApp e retornamos com uma proposta personalizada.</p></details>
+<details><summary>O site é responsivo para celular?</summary><p>Sim, todos os projetos da Atlas são 100% responsivos, com a mesma qualidade em qualquer tela.</p></details>
+</div></section>
+
+<section><div class="wrap"><div class="final">
+<span class="tag">Vamos conversar</span><h2>Pronto para transformar sua presença digital?</h2>
+<p class="sub">Fale com a Atlas e descubra como podemos levar sua marca para o próximo nível.</p>
+<a class="btn b1" href="https://wa.me/5585981591168" target="_blank" rel="noopener">Fale Conosco no WhatsApp ↗</a>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<div><div class="logo"><i></i>Atlas Web Studio</div><p style="color:var(--muted);font-size:.93rem">Sites que elevam marcas.<br>Resultados que transformam negócios.</p></div>
+<div><h4>Navegação</h4><ul><li><a href="#inicio">Início</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#projetos">Portfólio</a></li><li><a href="#beneficios">Benefícios</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+<div><h4>Serviços</h4><ul><li>Criação de Sites</li><li>Landing Pages</li><li>Cardápios Digitais</li><li>Soluções Personalizadas</li></ul></div>
+<div><h4>Contato</h4><ul><li><a href="https://wa.me/5585981591168" target="_blank" rel="noopener">+55 85 98159-1168</a></li><li><a href="https://www.instagram.com/atlas_sit3s/" target="_blank" rel="noopener">@atlas_sit3s</a></li><li>Fortaleza - CE</li></ul></div>
+<div class="copy">© <span id="y">2026</span> Atlas Web Studio. Todos os direitos reservados. Desenvolvido com precisão e propósito.</div>
+</div></footer>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+var m=document.getElementById('m');document.getElementById('mb').addEventListener('click',function(){m.classList.toggle('open')});
+m.addEventListener('click',function(){m.classList.remove('open')});
+</script>
+</body>
+</html>
